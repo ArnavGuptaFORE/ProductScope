@@ -1,0 +1,149 @@
+{
+  "intro": {
+    "title": "Our Target Users",
+    "description": "ProductScope is designed for Indian college students who need smarter financial tools that understand their unique challenges, opportunities, and aspirations."
+  },
+  "personas": [
+    {
+      "id": "engineering-student",
+      "name": "Arjun Kumar",
+      "role": "3rd Year Computer Science Student",
+      "age": 21,
+      "location": "Delhi University",
+      "bio": "Ambitious engineering student balancing academics, internships, and future planning. Lives on a tight budget but dreams of financial independence.",
+      "image": "/personas/engineering-student.jpg",
+      "pains": [
+        "Struggles to track expenses across multiple payment apps",
+        "Difficulty saving money on an irregular income from internships",
+        "Lacks understanding of investment options suitable for students",
+        "Worried about student loan repayment post-graduation",
+        "No clear financial roadmap for career transitions"
+      ],
+      "jobsToBeDone": [
+        "Track all expenses automatically across different platforms",
+        "Set up emergency funds with micro-investments",
+        "Understand and invest in student-friendly financial products",
+        "Plan finances for post-graduation life",
+        "Build credit history responsibly"
+      ],
+      "goals": [
+        "Land a high-paying tech job",
+        "Achieve financial literacy",
+        "Build savings despite limited income"
+      ],
+      "frustrations": [
+        "Complex financial apps not designed for students",
+        "High minimum investment requirements",
+        "Lack of financial education in curriculum"
+      ]
+    },
+    {
+      "id": "commerce-student",
+      "name": "Priya Sharma",
+      "role": "2nd Year B.Com Student",
+      "age": 20,
+      "location": "Mumbai University",
+      "bio": "Commerce student with entrepreneurial aspirations. Part-time tutor earning modest income while preparing for CA exams.",
+      "image": "/personas/commerce-student.jpg",
+      "pains": [
+        "Managing multiple income streams from tutoring and family support",
+        "Difficulty understanding practical applications of theoretical financial concepts",
+        "Lack of access to professional financial planning tools",
+        "Uncertainty about career path and associated financial planning",
+        "Limited access to credit or financial products due to age and income"
+      ],
+      "jobsToBeDone": [
+        "Consolidate and categorize income from multiple sources",
+        "Apply theoretical knowledge to real financial decisions",
+        "Access student-oriented credit building opportunities",
+        "Plan finances for professional exam fees and preparation",
+        "Start building a portfolio of financial assets"
+      ],
+      "goals": [
+        "Pass CA exams and establish practice",
+        "Start a small business or consultancy",
+        "Achieve financial independence early"
+      ],
+      "frustrations": [
+        "Gap between academic theory and practical application",
+        "Limited financial products for young adults",
+        "Complexity of tax and investment planning"
+      ]
+    },
+    {
+      "id": "creative-student",
+      "name": "Aaditya Mehta",
+      "role": "1st Year Design Student",
+      "age": 19,
+      "location": "Bangalore Design College",
+      "bio": "Creative student passionate about design and innovation. Freelances on design projects while studying, with irregular but growing income.",
+      "image": "/personas/creative-student.jpg",
+      "pains": [
+        "Highly irregular income from freelance design work",
+        "Difficulty planning expenses for expensive design software and equipment",
+        "Lack of financial structure for creative career paths",
+        "Parents don't understand the financial potential of creative fields",
+        "No guidance on managing client payments and taxes"
+      ],
+      "jobsToBeDone": [
+        "Smooth out irregular income with smart budgeting",
+        "Save for expensive professional tools and software",
+        "Understand taxation for freelance income",
+        "Build financial credibility with family",
+        "Plan for the unique financial journey of creative careers"
+      ],
+      "goals": [
+        "Build a successful design studio",
+        "Achieve financial stability in creative field",
+        "Prove creative careers can be financially rewarding"
+      ],
+      "frustrations": [
+        "Financial products don't cater to irregular income",
+        "Lack of understanding from traditional financial advisors",
+        "Complex freelance tax and payment management"
+      ]
+    },
+    {
+      "id": "graduate-student",
+      "name": "Sneha Patel",
+      "role": "MBA 1st Year Student",
+      "age": 24,
+      "location": "IIM Ahmedabad",
+      "bio": "MBA student with prior work experience, planning a career pivot. Has student loans to manage and high post-MBA salary expectations.",
+      "image": "/personas/graduate-student.jpg",
+      "pains": [
+        "High student loan burden with deferred payments",
+        "Need to manage finances during unpaid internships",
+        "Pressure to maximize ROI on expensive MBA education",
+        "Uncertainty about post-MBA salary negotiations and offers",
+        "Balancing current financial constraints with future high-earning potential"
+      ],
+      "jobsToBeDone": [
+        "Plan loan repayment strategy aligned with future earnings",
+        "Manage finances during low/no income internship periods",
+        "Optimize financial decisions for maximum MBA ROI",
+        "Prepare for significant salary and lifestyle changes post-graduation",
+        "Build professional financial habits for future high-earning career"
+      ],
+      "goals": [
+        "Secure high-paying consulting or finance role",
+        "Pay off student loans within 3-5 years",
+        "Build substantial savings and investment portfolio"
+      ],
+      "frustrations": [
+        "Financial advice doesn't account for dramatic income changes",
+        "Loan repayment options are inflexible",
+        "Investment advice assumes steady income progression"
+      ]
+    }
+  ],
+  "designImplications": [
+    "Simple, intuitive interface that doesn't overwhelm young users",
+    "Flexible financial products that adapt to irregular student income",
+    "Educational content integrated into every financial decision",
+    "Peer-to-peer features for learning from other students",
+    "Clear visualization of financial progress and goals",
+    "Integration with popular student payment platforms",
+    "Mobile-first design for smartphone-native generation"
+  ]
+}

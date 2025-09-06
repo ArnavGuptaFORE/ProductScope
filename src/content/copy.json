@@ -1,0 +1,136 @@
+{
+  "global": {
+    "appName": "ProductScope",
+    "tagline": "Smart Fintech for Smart Students",
+    "loading": "Loading...",
+    "error": "Something went wrong. Please try again.",
+    "success": "Success!",
+    "continue": "Continue",
+    "back": "Back",
+    "next": "Next",
+    "done": "Done",
+    "save": "Save",
+    "cancel": "Cancel",
+    "reset": "Reset",
+    "apply": "Apply",
+    "dismiss": "Dismiss",
+    "snooze": "Snooze"
+  },
+  "landing": {
+    "hero": {
+      "title": "Experience the Future of Student Finance",
+      "subtitle": "Try our interactive prototype and see how ProductScope transforms financial management for college students.",
+      "primaryCTA": "Start Prototype",
+      "secondaryCTA": "Reset Demo"
+    }
+  },
+  "onboarding": {
+    "welcome": {
+      "title": "Welcome to ProductScope!",
+      "subtitle": "Let's set up your personalized financial journey",
+      "description": "We'll help you take control of your finances with smart tools designed specifically for students like you."
+    },
+    "persona": {
+      "title": "Tell us about yourself",
+      "subtitle": "Choose the profile that best describes you",
+      "description": "This helps us personalize your experience and provide relevant financial guidance."
+    },
+    "goals": {
+      "title": "What are your financial goals?",
+      "subtitle": "Select all that apply to you",
+      "description": "We'll tailor our recommendations based on your priorities.",
+      "options": [
+        "Track my spending better",
+        "Build an emergency fund",
+        "Save for equipment/tools",
+        "Split bills with roommates",
+        "Learn about investing",
+        "Prepare for post-graduation",
+        "Reduce unnecessary expenses",
+        "Build credit history"
+      ]
+    }
+  },
+  "connect": {
+    "title": "Connect Your Bank Account",
+    "subtitle": "Link your account to get started with expense tracking",
+    "description": "We use bank-level security to safely connect your account. Your data is encrypted and never shared.",
+    "selectProvider": "Choose your bank or payment app",
+    "connecting": "Connecting to your account...",
+    "connected": "Successfully connected!",
+    "disconnect": "Disconnect Account",
+    "accountMasked": "Account ending in"
+  },
+  "split": {
+    "title": "Create a Bill Split",
+    "subtitle": "Split expenses with friends and roommates",
+    "description": "Easily divide bills and track who owes what with automatic calculations.",
+    "billName": "Bill Name",
+    "billNamePlaceholder": "e.g., Electricity Bill, Grocery Shopping",
+    "amount": "Total Amount",
+    "amountPlaceholder": "Enter amount in ₹",
+    "dueDate": "Due Date",
+    "addMembers": "Add Members",
+    "membersPlaceholder": "Add roommates or friends",
+    "equalShares": "Equal shares",
+    "customShares": "Custom shares",
+    "createSplit": "Create Split",
+    "copyUPI": "Copy UPI Request",
+    "splitCreated": "Split created successfully!",
+    "suggestions": ["Arjun", "Priya", "Rahul", "Sneha", "Aaditya", "Rohan", "Ananya", "Karan"]
+  },
+  "budget": {
+    "title": "Set Your Monthly Budget",
+    "subtitle": "Plan your spending across different categories",
+    "description": "We've suggested amounts based on your profile. Adjust them to match your needs.",
+    "totalBudget": "Total Monthly Budget",
+    "remaining": "Remaining",
+    "exceeded": "Over budget by",
+    "lockBudget": "Lock Budget",
+    "budgetLocked": "Budget saved successfully!",
+    "adjustSlider": "Drag to adjust amount"
+  },
+  "nudges": {
+    "title": "Smart Financial Nudges",
+    "subtitle": "Personalized recommendations for better financial health",
+    "description": "Based on your spending patterns and goals, here are some suggestions to help you save more.",
+    "noNudges": "All good! We'll alert you when something needs attention.",
+    "applied": "Applied successfully!",
+    "snoozed": "Reminder set for next week",
+    "dismissed": "Recommendation dismissed"
+  },
+  "summary": {
+    "title": "Your Financial Snapshot",
+    "subtitle": "Overview of your current financial status",
+    "description": "Here's how you're doing this month. Keep up the great work!",
+    "monthlyAllowance": "Monthly Allowance",
+    "budgetTotal": "Budget Total",
+    "remaining": "Remaining",
+    "activeSplits": "Active Splits",
+    "nextDue": "Next Due",
+    "lastNudge": "Last Applied Nudge",
+    "exportPNG": "Export Snapshot (PNG)",
+    "restart": "Restart Demo",
+    "exported": "Snapshot exported successfully!"
+  },
+  "toasts": {
+    "connectionSuccess": "Bank account connected successfully!",
+    "connectionError": "Failed to connect account. Please try again.",
+    "splitCreated": "Bill split created and shared with members",
+    "budgetSaved": "Monthly budget saved successfully",
+    "nudgeApplied": "Recommendation applied to your budget",
+    "snapshotExported": "Financial snapshot exported as PNG",
+    "demoReset": "Demo has been reset successfully"
+  },
+  "errors": {
+    "required": "This field is required",
+    "invalidAmount": "Please enter a valid amount",
+    "selectPersona": "Please select a persona to continue",
+    "selectGoals": "Please select at least one goal",
+    "connectAccount": "Please connect an account first",
+    "budgetExceeded": "Total budget cannot exceed monthly allowance",
+    "splitMembers": "Please add at least one member",
+    "exportFailed": "Failed to export snapshot. Please try again."
+  }
+}
+

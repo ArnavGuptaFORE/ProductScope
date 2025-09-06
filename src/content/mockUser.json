@@ -1,0 +1,40 @@
+{
+  "profiles": {
+    "engineering-student": {
+      "monthlyAllowance": 20000,
+      "cityType": "metro",
+      "collegeTier": "tier1",
+      "incomeSource": ["family", "internship"],
+      "financialGoals": ["emergency_fund", "laptop_upgrade", "placement_prep"]
+    },
+    "commerce-student": {
+      "monthlyAllowance": 15000,
+      "cityType": "tier2",
+      "collegeTier": "tier2",
+      "incomeSource": ["family", "tutoring"],
+      "financialGoals": ["ca_exam_fees", "emergency_fund", "small_business"]
+    },
+    "creative-student": {
+      "monthlyAllowance": 18000,
+      "cityType": "metro",
+      "collegeTier": "private",
+      "incomeSource": ["family", "freelance"],
+      "financialGoals": ["professional_tools", "portfolio", "studio_setup"]
+    },
+    "graduate-student": {
+      "monthlyAllowance": 35000,
+      "cityType": "metro",
+      "collegeTier": "iim",
+      "incomeSource": ["loan", "savings"],
+      "financialGoals": ["loan_repayment", "high_salary_job", "investment_start"]
+    }
+  },
+  "defaultProfile": {
+    "monthlyAllowance": 20000,
+    "cityType": "metro",
+    "collegeTier": "tier1",
+    "incomeSource": ["family"],
+    "financialGoals": ["emergency_fund", "financial_literacy"]
+  }
+}
+

@@ -1,0 +1,26 @@
+{
+  "brand": {
+    "name": "ProductScope",
+    "tagline": "Smart Fintech for Smart Students",
+    "description": "Empowering Indian college students with intelligent financial tools designed for their unique journey."
+  },
+  "navigation": [
+    { "label": "Home", "href": "/" },
+    { "label": "Prototype", "href": "/prototype" }
+  ],
+  "cta": {
+    "primary": "Start Prototype",
+    "secondary": "Reset Demo",
+    "contact": "Contact Team"
+  },
+  "social": {
+    "email": "team@productscope.dev",
+    "linkedin": "https://linkedin.com/company/productscope",
+    "github": "https://github.com/productscope"
+  },
+  "theme": {
+    "primaryColor": "#0f172a",
+    "accentColor": "#14b8a6"
+  }
+}
+

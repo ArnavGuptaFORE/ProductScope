@@ -1,0 +1,47 @@
+{
+  "providers": [
+    {
+      "id": "jupiter",
+      "name": "Jupiter",
+      "logo": "🪐",
+      "type": "neobank",
+      "description": "Smart banking for millennials"
+    },
+    {
+      "id": "cred",
+      "name": "CRED",
+      "logo": "💳",
+      "type": "fintech",
+      "description": "Credit card bill payments & rewards"
+    },
+    {
+      "id": "hdfc",
+      "name": "HDFC Bank",
+      "logo": "🏦",
+      "type": "traditional",
+      "description": "India's leading private bank"
+    },
+    {
+      "id": "sbi",
+      "name": "State Bank of India",
+      "logo": "🏛️",
+      "type": "public",
+      "description": "India's largest public sector bank"
+    },
+    {
+      "id": "paytm",
+      "name": "Paytm Payments Bank",
+      "logo": "📱",
+      "type": "digital",
+      "description": "Digital-first banking experience"
+    },
+    {
+      "id": "phonepe",
+      "name": "PhonePe",
+      "logo": "📲",
+      "type": "upi",
+      "description": "UPI payments & financial services"
+    }
+  ]
+}
+

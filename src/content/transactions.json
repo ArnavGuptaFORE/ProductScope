@@ -1,0 +1,147 @@
+{
+  "transactions": [
+    {
+      "id": "txn_001",
+      "timestamp": "2024-01-15T10:30:00Z",
+      "merchant": "Swiggy",
+      "category": "food",
+      "amount": 280,
+      "description": "Lunch order - Biryani",
+      "paymentMethod": "UPI"
+    },
+    {
+      "id": "txn_002",
+      "timestamp": "2024-01-15T08:15:00Z",
+      "merchant": "Ola",
+      "category": "travel",
+      "amount": 120,
+      "description": "Ride to college",
+      "paymentMethod": "Wallet"
+    },
+    {
+      "id": "txn_003",
+      "timestamp": "2024-01-14T19:45:00Z",
+      "merchant": "BookMyShow",
+      "category": "shopping",
+      "amount": 300,
+      "description": "Movie tickets",
+      "paymentMethod": "Card"
+    },
+    {
+      "id": "txn_004",
+      "timestamp": "2024-01-14T14:20:00Z",
+      "merchant": "Amazon",
+      "category": "education",
+      "amount": 1200,
+      "description": "Programming books",
+      "paymentMethod": "UPI"
+    },
+    {
+      "id": "txn_005",
+      "timestamp": "2024-01-13T20:30:00Z",
+      "merchant": "Zomato",
+      "category": "food",
+      "amount": 450,
+      "description": "Dinner with friends",
+      "paymentMethod": "UPI"
+    },
+    {
+      "id": "txn_006",
+      "timestamp": "2024-01-13T11:00:00Z",
+      "merchant": "Metro Card Recharge",
+      "category": "travel",
+      "amount": 500,
+      "description": "Monthly metro pass",
+      "paymentMethod": "UPI"
+    },
+    {
+      "id": "txn_007",
+      "timestamp": "2024-01-12T16:45:00Z",
+      "merchant": "Myntra",
+      "category": "shopping",
+      "amount": 1800,
+      "description": "Winter clothes",
+      "paymentMethod": "Card"
+    },
+    {
+      "id": "txn_008",
+      "timestamp": "2024-01-12T09:30:00Z",
+      "merchant": "Starbucks",
+      "category": "food",
+      "amount": 320,
+      "description": "Coffee study session",
+      "paymentMethod": "UPI"
+    },
+    {
+      "id": "txn_009",
+      "timestamp": "2024-01-11T18:00:00Z",
+      "merchant": "Uber",
+      "category": "travel",
+      "amount": 180,
+      "description": "Ride home",
+      "paymentMethod": "Wallet"
+    },
+    {
+      "id": "txn_010",
+      "timestamp": "2024-01-11T12:15:00Z",
+      "merchant": "Campus Canteen",
+      "category": "food",
+      "amount": 85,
+      "description": "Lunch",
+      "paymentMethod": "Cash"
+    },
+    {
+      "id": "txn_011",
+      "timestamp": "2024-01-10T21:30:00Z",
+      "merchant": "Netflix",
+      "category": "shopping",
+      "amount": 199,
+      "description": "Monthly subscription",
+      "paymentMethod": "Card"
+    },
+    {
+      "id": "txn_012",
+      "timestamp": "2024-01-10T15:20:00Z",
+      "merchant": "Flipkart",
+      "category": "education",
+      "amount": 800,
+      "description": "Stationery supplies",
+      "paymentMethod": "UPI"
+    },
+    {
+      "id": "txn_013",
+      "timestamp": "2024-01-09T19:15:00Z",
+      "merchant": "Domino's",
+      "category": "food",
+      "amount": 600,
+      "description": "Pizza night with roommates",
+      "paymentMethod": "UPI"
+    },
+    {
+      "id": "txn_014",
+      "timestamp": "2024-01-09T10:45:00Z",
+      "merchant": "Auto Rickshaw",
+      "category": "travel",
+      "amount": 60,
+      "description": "Short ride",
+      "paymentMethod": "Cash"
+    },
+    {
+      "id": "txn_015",
+      "timestamp": "2024-01-08T17:30:00Z",
+      "merchant": "Gym Membership",
+      "category": "other",
+      "amount": 2000,
+      "description": "Monthly gym fees",
+      "paymentMethod": "UPI"
+    }
+  ],
+  "summary": {
+    "totalTransactions": 15,
+    "totalAmount": 9192,
+    "averageTransaction": 612.8,
+    "topCategory": "food",
+    "topMerchant": "Zomato"
+  }
+}
+

@@ -1,0 +1,77 @@
+{
+  "categories": [
+    {
+      "id": "food",
+      "name": "Food & Dining",
+      "icon": "🍕",
+      "description": "Meals, snacks, and dining out",
+      "defaultBudgetByPersona": {
+        "engineering-student": 4000,
+        "commerce-student": 3000,
+        "creative-student": 3500,
+        "graduate-student": 6000
+      }
+    },
+    {
+      "id": "rent",
+      "name": "Rent & Utilities",
+      "icon": "🏠",
+      "description": "Accommodation and utility bills",
+      "defaultBudgetByPersona": {
+        "engineering-student": 8000,
+        "commerce-student": 6000,
+        "creative-student": 7000,
+        "graduate-student": 15000
+      }
+    },
+    {
+      "id": "travel",
+      "name": "Travel & Transport",
+      "icon": "🚌",
+      "description": "Local transport and travel expenses",
+      "defaultBudgetByPersona": {
+        "engineering-student": 2000,
+        "commerce-student": 1500,
+        "creative-student": 2500,
+        "graduate-student": 3000
+      }
+    },
+    {
+      "id": "shopping",
+      "name": "Shopping & Entertainment",
+      "icon": "🛍️",
+      "description": "Clothes, gadgets, movies, and fun",
+      "defaultBudgetByPersona": {
+        "engineering-student": 3000,
+        "commerce-student": 2000,
+        "creative-student": 4000,
+        "graduate-student": 5000
+      }
+    },
+    {
+      "id": "education",
+      "name": "Education & Books",
+      "icon": "📚",
+      "description": "Course materials, books, and learning",
+      "defaultBudgetByPersona": {
+        "engineering-student": 2000,
+        "commerce-student": 1500,
+        "creative-student": 3000,
+        "graduate-student": 4000
+      }
+    },
+    {
+      "id": "other",
+      "name": "Other Expenses",
+      "icon": "💰",
+      "description": "Miscellaneous and unexpected expenses",
+      "defaultBudgetByPersona": {
+        "engineering-student": 1500,
+        "commerce-student": 1000,
+        "creative-student": 2000,
+        "graduate-student": 2000
+      }
+    }
+  ]
+}
+
